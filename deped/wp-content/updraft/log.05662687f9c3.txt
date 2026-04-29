@@ -1,0 +1,230 @@
+0000.001 (0) Opened log file at time: Thu, 26 Mar 2026 06:19:33 +0000 on http://depedpang2.local
+0000.006 (0) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.1 WP: 6.9.4 PHP: 8.0.30 (cgi-fcgi, Windows NT DESKTOP-6QRIFTD 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 85.3M | 88M) multisite: N openssl: OpenSSL 1.1.1t  7 Feb 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0000.010 (0) Free space on disk containing Updraft's temporary directory: 14830.8 MB
+0000.016 (0) Tasks: Backup files: 1 (schedule: daily) Backup DB:  (schedule: daily)
+0000.019 (0) Processed schedules. Combining jobs from identical schedules. Tasks now: Backup files: 1 Backup DB: 1
+0000.248 (0) Requesting semaphore lock (fd) (apparently via scheduler: last_scheduled_action_called_at=1774487115, seconds_ago=18859)
+0000.256 (0) Semaphore (fd, wp_options) was stuck, set lock time to 2026-03-26 06:19:34
+0000.260 (0) Semaphore (fd, wp_options) reset to 1
+0000.263 (0) Set semaphore last lock (fd) time to 2026-03-26 06:19:34
+0000.267 (0) Semaphore lock (fd) complete
+0000.277 (0) Backup run: resumption=0, nonce=05662687f9c3, file_nonce=05662687f9c3 begun at=1774505973 (1s ago), job type=backup
+0000.283 (0) Scheduling a resumption (1) after 300 seconds (1774506274) in case this run gets aborted
+0000.322 (0) Checking if we have a zip executable available
+0000.329 (0) Creation of backups of directories: beginning
+0000.341 (0) Beginning creation of dump of plugins (split every: 400 MB)
+0007.364 (0) Total entities for the zip file: 2367 directories, 14203 files (0 skipped as non-modified), 219.3 MB
+0007.383 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 2.0 seconds have passed since the last write (0 MB, 1 (1) files added so far); re-opening (prior size: 0 KB)
+0007.510 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 100 files added (on-disk size: 430.2 KB)
+0007.531 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 200 files added (on-disk size: 430.2 KB)
+0007.579 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 300 files added (on-disk size: 430.2 KB)
+0007.616 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 400 files added (on-disk size: 430.2 KB)
+0007.640 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 500 files added (on-disk size: 430.2 KB)
+0007.683 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 600 files added (on-disk size: 430.2 KB)
+0007.733 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 700 files added (on-disk size: 430.2 KB)
+0007.784 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 800 files added (on-disk size: 430.2 KB)
+0007.837 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 900 files added (on-disk size: 430.2 KB)
+0007.880 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1000 files added (on-disk size: 430.2 KB)
+0007.884 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (24.3 MB, 14203 files batched, 1001 (1002) added so far); re-opening (prior size: 430.2 KB)
+0033.303 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1100 files added (on-disk size: 5583.8 KB)
+0033.325 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1200 files added (on-disk size: 5583.8 KB)
+0033.356 (0) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1300 files added (on-disk size: 5583.8 KB)
+0033.379 (0) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.8 MB, 14203 files batched, 361 (1363) added so far); re-opening (prior size: 5583.8 KB)
+0308.149 (1) Opened log file at time: Thu, 26 Mar 2026 06:24:42 +0000 on http://depedpang2.local
+0308.152 (1) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.1 WP: 6.9.4 PHP: 8.0.30 (cgi-fcgi, Windows NT DESKTOP-6QRIFTD 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 84.2M | 102M) multisite: N openssl: OpenSSL 1.1.1t  7 Feb 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0308.155 (1) Free space on disk containing Updraft's temporary directory: 14809.8 MB
+0308.184 (1) Requesting backup semaphore lock (udp_backupjob_05662687f9c3)
+0308.191 (1) [Debug] Lock option (updraft_lock_udp_backupjob_05662687f9c3, wp_options) was created in the database
+0308.192 (1) [Info] Lock (updraft_lock_udp_backupjob_05662687f9c3, wp_options) acquired after initialising the database
+0308.197 (1) Backup run: resumption=1, nonce=05662687f9c3, file_nonce=05662687f9c3 begun at=1774505973 (309s ago), job type=backup, previous check-in=33.25s
+0308.202 (1) Scheduling a resumption (2) after 300 seconds (1774506582) in case this run gets aborted
+0308.222 (1) Checking if we have a zip executable available
+0308.225 (1) Creation of backups of directories: had begun; will resume
+0308.229 (1) Beginning creation of dump of plugins (split every: 400 MB)
+0308.233 (1) File exists (C:\Users\Asus\Local Sites\deped-sdo-ii-pangasinan\app\public/wp-content/updraft/backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp), but was not modified within the last 30 seconds, so we assume that any previous run has now terminated (time_mod=1774506007, time_now=1774506282, diff=275)
+0308.261 (1) backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: Zip file already exists, with 1002 files
+0312.444 (1) Total entities for the zip file: 2367 directories, 14203 files (0 skipped as non-modified), 219.3 MB
+0312.497 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 100 files added (on-disk size: 5583.8 KB)
+0312.505 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 200 files added (on-disk size: 5583.8 KB)
+0312.513 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 300 files added (on-disk size: 5583.8 KB)
+0312.521 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 400 files added (on-disk size: 5583.8 KB)
+0312.529 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 500 files added (on-disk size: 5583.8 KB)
+0312.538 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 600 files added (on-disk size: 5583.8 KB)
+0312.546 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 700 files added (on-disk size: 5583.8 KB)
+0312.556 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 800 files added (on-disk size: 5583.8 KB)
+0312.565 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 900 files added (on-disk size: 5583.8 KB)
+0312.572 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1000 files added (on-disk size: 5583.8 KB)
+0312.596 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1100 files added (on-disk size: 5583.8 KB)
+0312.636 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1200 files added (on-disk size: 5583.8 KB)
+0312.678 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1300 files added (on-disk size: 5583.8 KB)
+0312.705 (1) Adding batch to zip file (UpdraftPlus_ZipArchive): over 25 MB added on this batch (25.8 MB, 14203 files batched, 361 (361) added so far); re-opening (prior size: 5583.8 KB)
+0322.162 (1) A useful amount of data was added after this amount of zip processing: 10.1 s (normalised: 9.8 s, rate: 2618.8 KB/s)
+0322.169 (1) Performance is good - will increase the amount of data we attempt to batch (time=10.092267990112, normalised_time=9.7754583269996, max_time=33, data points known=1, old_max_bytes=26214400, new_max_bytes=53096755)
+0322.233 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1400 files added (on-disk size: 11583.5 KB)
+0322.269 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1500 files added (on-disk size: 11583.5 KB)
+0322.289 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1600 files added (on-disk size: 11583.5 KB)
+0322.307 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1700 files added (on-disk size: 11583.5 KB)
+0322.329 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1800 files added (on-disk size: 11583.5 KB)
+0322.349 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1900 files added (on-disk size: 11583.5 KB)
+0322.367 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2000 files added (on-disk size: 11583.5 KB)
+0322.391 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2100 files added (on-disk size: 11583.5 KB)
+0322.409 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2200 files added (on-disk size: 11583.5 KB)
+0322.448 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2300 files added (on-disk size: 11583.5 KB)
+0322.465 (1) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (30.8 MB, 14203 files batched, 1001 (1362) added so far); re-opening (prior size: 11583.5 KB)
+0352.087 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2400 files added (on-disk size: 20753 KB)
+0352.109 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2500 files added (on-disk size: 20753 KB)
+0352.135 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2600 files added (on-disk size: 20753 KB)
+0352.170 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2700 files added (on-disk size: 20753 KB)
+0352.189 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2800 files added (on-disk size: 20753 KB)
+0352.214 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2900 files added (on-disk size: 20753 KB)
+0352.245 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3000 files added (on-disk size: 20753 KB)
+0352.277 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3100 files added (on-disk size: 20753 KB)
+0352.317 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3200 files added (on-disk size: 20753 KB)
+0352.357 (1) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3300 files added (on-disk size: 20753 KB)
+0352.386 (1) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (7.4 MB, 14203 files batched, 1001 (2363) added so far); re-opening (prior size: 20753 KB)
+0609.802 (2) Opened log file at time: Thu, 26 Mar 2026 06:29:43 +0000 on http://depedpang2.local
+0609.805 (2) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.1 WP: 6.9.4 PHP: 8.0.30 (cgi-fcgi, Windows NT DESKTOP-6QRIFTD 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 84.2M | 86M) multisite: N openssl: OpenSSL 1.1.1t  7 Feb 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+0609.808 (2) Free space on disk containing Updraft's temporary directory: 14777.9 MB
+0609.811 (2) Requesting backup semaphore lock (udp_backupjob_05662687f9c3)
+0609.814 (2) [Info] Lock (updraft_lock_udp_backupjob_05662687f9c3, wp_options) acquired
+0609.819 (2) Backup run: resumption=2, nonce=05662687f9c3, file_nonce=05662687f9c3 begun at=1774505973 (610s ago), job type=backup, previous check-in=43.86s
+0609.825 (2) Scheduling a resumption (3) after 300 seconds (1774506883) in case this run gets aborted
+0609.836 (2) Checking if we have a zip executable available
+0609.838 (2) Creation of backups of directories: had begun; will resume
+0609.843 (2) Beginning creation of dump of plugins (split every: 400 MB)
+0609.846 (2) File exists (C:\Users\Asus\Local Sites\deped-sdo-ii-pangasinan\app\public/wp-content/updraft/backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp), but was not modified within the last 30 seconds, so we assume that any previous run has now terminated (time_mod=1774506326, time_now=1774506583, diff=257)
+0609.895 (2) backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: Zip file already exists, with 2364 files
+0614.855 (2) Total entities for the zip file: 2367 directories, 14203 files (0 skipped as non-modified), 219.3 MB
+0614.905 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 100 files added (on-disk size: 20753 KB)
+0614.909 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 200 files added (on-disk size: 20753 KB)
+0614.913 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 300 files added (on-disk size: 20753 KB)
+0614.916 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 400 files added (on-disk size: 20753 KB)
+0614.920 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 500 files added (on-disk size: 20753 KB)
+0614.924 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 600 files added (on-disk size: 20753 KB)
+0614.931 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 700 files added (on-disk size: 20753 KB)
+0614.938 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 800 files added (on-disk size: 20753 KB)
+0614.945 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 900 files added (on-disk size: 20753 KB)
+0614.954 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1000 files added (on-disk size: 20753 KB)
+0614.966 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1100 files added (on-disk size: 20753 KB)
+0614.979 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1200 files added (on-disk size: 20753 KB)
+0614.990 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1300 files added (on-disk size: 20753 KB)
+0614.999 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1400 files added (on-disk size: 20753 KB)
+0615.007 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1500 files added (on-disk size: 20753 KB)
+0615.013 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1600 files added (on-disk size: 20753 KB)
+0615.018 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1700 files added (on-disk size: 20753 KB)
+0615.024 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1800 files added (on-disk size: 20753 KB)
+0615.032 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1900 files added (on-disk size: 20753 KB)
+0615.040 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2000 files added (on-disk size: 20753 KB)
+0615.051 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2100 files added (on-disk size: 20753 KB)
+0615.058 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2200 files added (on-disk size: 20753 KB)
+0615.063 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2300 files added (on-disk size: 20753 KB)
+0615.073 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2400 files added (on-disk size: 20753 KB)
+0615.108 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2500 files added (on-disk size: 20753 KB)
+0615.140 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2600 files added (on-disk size: 20753 KB)
+0615.164 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2700 files added (on-disk size: 20753 KB)
+0615.183 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2800 files added (on-disk size: 20753 KB)
+0615.217 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2900 files added (on-disk size: 20753 KB)
+0615.241 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3000 files added (on-disk size: 20753 KB)
+0615.279 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3100 files added (on-disk size: 20753 KB)
+0615.309 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3200 files added (on-disk size: 20753 KB)
+0615.328 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3300 files added (on-disk size: 20753 KB)
+0615.342 (2) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (7.4 MB, 14203 files batched, 1001 (1001) added so far); re-opening (prior size: 20753 KB)
+0637.300 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3400 files added (on-disk size: 23791.9 KB)
+0637.338 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3500 files added (on-disk size: 23791.9 KB)
+0637.358 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3600 files added (on-disk size: 23791.9 KB)
+0637.396 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3700 files added (on-disk size: 23791.9 KB)
+0637.436 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3800 files added (on-disk size: 23791.9 KB)
+0637.477 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3900 files added (on-disk size: 23791.9 KB)
+0637.519 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4000 files added (on-disk size: 23791.9 KB)
+0637.560 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4100 files added (on-disk size: 23791.9 KB)
+0637.598 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4200 files added (on-disk size: 23791.9 KB)
+0637.636 (2) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4300 files added (on-disk size: 23791.9 KB)
+0637.659 (2) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (26.6 MB, 14203 files batched, 1001 (2002) added so far); re-opening (prior size: 23791.9 KB)
+1491.386 (3) Opened log file at time: Thu, 26 Mar 2026 06:44:25 +0000 on http://depedpang2.local
+1491.389 (3) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.1 WP: 6.9.4 PHP: 8.0.30 (cgi-fcgi, Windows NT DESKTOP-6QRIFTD 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 84.2M | 90M) multisite: N openssl: OpenSSL 1.1.1t  7 Feb 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+1491.391 (3) Free space on disk containing Updraft's temporary directory: 14742 MB
+1491.394 (3) Requesting backup semaphore lock (udp_backupjob_05662687f9c3)
+1491.398 (3) [Info] Lock (updraft_lock_udp_backupjob_05662687f9c3, wp_options) acquired
+1491.402 (3) Backup run: resumption=3, nonce=05662687f9c3, file_nonce=05662687f9c3 begun at=1774505973 (1492s ago), job type=backup, previous check-in=27.41s
+1491.407 (3) Scheduling a resumption (4) after 300 seconds (1774507765) in case this run gets aborted
+1491.417 (3) Checking if we have a zip executable available
+1491.419 (3) Creation of backups of directories: had begun; will resume
+1491.422 (3) Beginning creation of dump of plugins (split every: 400 MB)
+1491.425 (3) Deleting old temporary file: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp.01296145
+1491.427 (3) Deleting old temporary file: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp.012e3f5d
+1491.427 (3) Deleting old temporary file: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp.013299af
+1491.429 (3) File exists (C:\Users\Asus\Local Sites\deped-sdo-ii-pangasinan\app\public/wp-content/updraft/backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp), but was not modified within the last 30 seconds, so we assume that any previous run has now terminated (time_mod=1774506611, time_now=1774507465, diff=854)
+1491.460 (3) backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: Zip file already exists, with 3365 files
+1494.745 (3) Total entities for the zip file: 2367 directories, 14203 files (0 skipped as non-modified), 219.3 MB
+1494.772 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 100 files added (on-disk size: 23791.9 KB)
+1494.775 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 200 files added (on-disk size: 23791.9 KB)
+1494.778 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 300 files added (on-disk size: 23791.9 KB)
+1494.781 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 400 files added (on-disk size: 23791.9 KB)
+1494.785 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 500 files added (on-disk size: 23791.9 KB)
+1494.788 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 600 files added (on-disk size: 23791.9 KB)
+1494.791 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 700 files added (on-disk size: 23791.9 KB)
+1494.794 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 800 files added (on-disk size: 23791.9 KB)
+1494.797 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 900 files added (on-disk size: 23791.9 KB)
+1494.800 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1000 files added (on-disk size: 23791.9 KB)
+1494.805 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1100 files added (on-disk size: 23791.9 KB)
+1494.808 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1200 files added (on-disk size: 23791.9 KB)
+1494.811 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1300 files added (on-disk size: 23791.9 KB)
+1494.814 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1400 files added (on-disk size: 23791.9 KB)
+1494.817 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1500 files added (on-disk size: 23791.9 KB)
+1494.819 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1600 files added (on-disk size: 23791.9 KB)
+1494.822 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1700 files added (on-disk size: 23791.9 KB)
+1494.825 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1800 files added (on-disk size: 23791.9 KB)
+1494.828 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 1900 files added (on-disk size: 23791.9 KB)
+1494.831 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2000 files added (on-disk size: 23791.9 KB)
+1494.836 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2100 files added (on-disk size: 23791.9 KB)
+1494.839 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2200 files added (on-disk size: 23791.9 KB)
+1494.842 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2300 files added (on-disk size: 23791.9 KB)
+1494.845 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2400 files added (on-disk size: 23791.9 KB)
+1494.848 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2500 files added (on-disk size: 23791.9 KB)
+1494.851 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2600 files added (on-disk size: 23791.9 KB)
+1494.854 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2700 files added (on-disk size: 23791.9 KB)
+1494.856 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2800 files added (on-disk size: 23791.9 KB)
+1494.859 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 2900 files added (on-disk size: 23791.9 KB)
+1494.862 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3000 files added (on-disk size: 23791.9 KB)
+1494.868 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3100 files added (on-disk size: 23791.9 KB)
+1494.870 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3200 files added (on-disk size: 23791.9 KB)
+1494.873 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3300 files added (on-disk size: 23791.9 KB)
+1494.880 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3400 files added (on-disk size: 23791.9 KB)
+1494.895 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3500 files added (on-disk size: 23791.9 KB)
+1494.909 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3600 files added (on-disk size: 23791.9 KB)
+1494.925 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3700 files added (on-disk size: 23791.9 KB)
+1494.941 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3800 files added (on-disk size: 23791.9 KB)
+1494.956 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 3900 files added (on-disk size: 23791.9 KB)
+1494.973 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4000 files added (on-disk size: 23791.9 KB)
+1494.990 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4100 files added (on-disk size: 23791.9 KB)
+1495.007 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4200 files added (on-disk size: 23791.9 KB)
+1495.023 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4300 files added (on-disk size: 23791.9 KB)
+1495.035 (3) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (26.6 MB, 14203 files batched, 1001 (1001) added so far); re-opening (prior size: 23791.9 KB)
+1516.034 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4400 files added (on-disk size: 30641 KB)
+1516.060 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4500 files added (on-disk size: 30641 KB)
+1516.078 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4600 files added (on-disk size: 30641 KB)
+1516.095 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4700 files added (on-disk size: 30641 KB)
+1516.111 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4800 files added (on-disk size: 30641 KB)
+1516.128 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 4900 files added (on-disk size: 30641 KB)
+1516.147 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5000 files added (on-disk size: 30641 KB)
+1516.165 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5100 files added (on-disk size: 30641 KB)
+1516.183 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5200 files added (on-disk size: 30641 KB)
+1516.201 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5300 files added (on-disk size: 30641 KB)
+1516.220 (3) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (12.7 MB, 14203 files batched, 1001 (2002) added so far); re-opening (prior size: 30641 KB)
+1531.013 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5400 files added (on-disk size: 36200.7 KB)
+1531.030 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5500 files added (on-disk size: 36200.7 KB)
+1531.050 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5600 files added (on-disk size: 36200.7 KB)
+1531.069 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5700 files added (on-disk size: 36200.7 KB)
+1531.090 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5800 files added (on-disk size: 36200.7 KB)
+1531.113 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 5900 files added (on-disk size: 36200.7 KB)
+1531.130 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 6000 files added (on-disk size: 36200.7 KB)
+1531.146 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 6100 files added (on-disk size: 36200.7 KB)
+1531.164 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 6200 files added (on-disk size: 36200.7 KB)
+1531.180 (3) Zip: backup_2026-03-26-0619_DepEd_SDO_II_Pangasinan_05662687f9c3-plugins.zip.tmp: 6300 files added (on-disk size: 36200.7 KB)
+1531.192 (3) Adding batch to zip file (UpdraftPlus_ZipArchive): over 1000 files added on this batch (10.3 MB, 14203 files batched, 1001 (3003) added so far); re-opening (prior size: 36200.7 KB)
+2232369.934 (4) Opened log file at time: Tue, 21 Apr 2026 02:25:43 +0000 on http://depedpang2.local
+2232369.938 (4) UpdraftPlus WordPress backup plugin (https://updraftplus.com): 1.26.1 WP: 6.9.4 PHP: 8.0.30 (cgi-fcgi, Windows NT DESKTOP-6QRIFTD 10.0 build 19045 (Windows 10) AMD64) MySQL: 8.0.35 (max packet size=1073741824) WPLANG: en_US Server: Apache/2.4.43 (Win32) mod_fcgid/2.3.9a safe_mode: 0 max_execution_time: 900 memory_limit: 256M (used: 84.3M | 86M) multisite: N openssl: OpenSSL 1.1.1t  7 Feb 2023 mcrypt: N LANG:  WP Proxy: disabled ZipArchive::addFile: Y
+2232369.941 (4) Free space on disk containing Updraft's temporary directory: 18511.2 MB
+2232369.962 (4) Requesting backup semaphore lock (udp_backupjob_05662687f9c3)
+2232369.971 (4) [Info] Lock (updraft_lock_udp_backupjob_05662687f9c3, wp_options) acquired
+2232369.974 (4) This backup task (05662687f9c3) is either complete or began over 2 days ago: ending (1776738343.8596, 1774505973) (existing jobdata keys: resume_interval, job_type, jobstatus, backup_time, job_time_ms, service, split_every, maxzipbatch, job_file_entities, option_cache, uploaded_lastreset, one_shot, followsups_allowed, last_sapi, is_scheduled_backup, backup_database, backup_files, remote_storage_instances, runs_started, current_resumption, binzip, filecreating_substatus, files_enumerated_at, run_times, useful_checkins)

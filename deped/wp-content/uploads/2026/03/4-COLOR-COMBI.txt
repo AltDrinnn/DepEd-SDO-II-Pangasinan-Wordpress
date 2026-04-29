@@ -1,0 +1,45 @@
+Primary: Royal Blue #2F5FB3
+
+Primary Blues
+Use for navbar, headers, banners
+Royal Blue: #2F5FB3
+Deep Blue: #244C93
+Sky Blue: #4DA3FF
+Light Sky Blue: #7CC0FF
+
+Secondary: Golden Yellow #F6C445
+Use for highlight sections, callouts, badges
+Golden Yellow: #F6C445
+Light Gold: #FFD76A
+Soft Yellow: #FFE9A8
+
+Accent: Sky Blue #4DA3FF
+Use for section backgrounds
+
+Light Gray: #F4F6FA
+
+Soft Blue Gray: #E9EEF7
+
+White: #FFFFFF
+Background: Light Gray #F4F6FA
+Text: Dark Gray #2C2C2C
+
+
+
+
+
+
+
+Color	Code
+Deep Blue	#244C93
+Royal Blue	#2F5FB3
+Sky Blue	#4DA3FF
+Light Sky	#7CC0FF
+Golden Yellow	#F6C445
+Light Gold	#FFD76A
+Soft Yellow	#FFE9A8
+Light Gray	#F4F6FA
+Soft Gray	#E9EEF7
+Dark Text	#2C2C2C
+
+Light Cream     #FFF3E0
