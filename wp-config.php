@@ -27,7 +27,7 @@ define( 'DB_NAME', 'deped_db' );
 define( 'DB_USER', 'root' );
 
 /** Database password */
-define( 'DB_PASSWORD', '' );
+define( 'DB_PASSWORD', 'market' );
 
 /** Database hostname */
 define( 'DB_HOST', 'localhost' );
@@ -73,8 +73,8 @@ $table_prefix = 'wp_';
 
 /* Add any custom values between this line and the "stop editing" line. */
 
-define('WP_HOME', 'http://192.168.1.50/deped');
-define('WP_SITEURL', 'http://192.168.1.50/deped');
+define('WP_HOME', 'http://localhost/deped');
+define('WP_SITEURL', 'http://localhost/deped');
 
 /**
  * For developers: WordPress debugging mode.
